@@ -34,11 +34,8 @@ function Footer() {
       </div>
 
       <div className="container footer-bottom">
-        <span>© 2026 DriveEase</span>
-        <span>
-          Demo only — no real bookings or payments. Car photos from{' '}
-          <a href="https://commons.wikimedia.org" target="_blank" rel="noreferrer">Wikimedia Commons</a>.
-        </span>
+        <span>© 2026 DriveEase ayma rashid</span>
+      
       </div>
     </footer>
   );
