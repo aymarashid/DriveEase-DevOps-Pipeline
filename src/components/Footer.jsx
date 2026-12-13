@@ -7,7 +7,7 @@ function Footer() {
       <div className="container footer-grid">
         <div className="footer-brand">
           <p className="footer-logo">Drive<span>Ease</span></p>
-          <p>Car rental in Lahore. Seven branches, one phone number, simple prices.</p>
+          <p>Car rental in Lahore.</p>
         </div>
 
         <div>
@@ -34,7 +34,7 @@ function Footer() {
       </div>
 
       <div className="container footer-bottom">
-        <span>© 2026 DriveEase · University frontend project</span>
+        <span>© 2026 DriveEase</span>
         <span>
           Demo only — no real bookings or payments. Car photos from{' '}
           <a href="https://commons.wikimedia.org" target="_blank" rel="noreferrer">Wikimedia Commons</a>.
