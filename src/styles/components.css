@@ -1,0 +1,116 @@
+/* ==========================================================
+   Reusable components
+   ========================================================== */
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 24px; }
+
+/* ---------- Logo ---------- */
+.logo { display: inline-flex; align-items: center; gap: 9px; font-family: var(--font-display); font-weight: 800; font-size: 1.2rem; letter-spacing: -0.03em; color: var(--text); }
+.logo-mark { width: 34px; height: 34px; border-radius: var(--radius); display: grid; place-items: center; color: #fff; background: var(--accent); }
+.logo-text span { color: var(--accent); }
+.logo-text small { display: block; font-family: var(--font-body); font-size: 0.68rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-3); margin-top: -2px; }
+
+/* ---------- Navbar ---------- */
+.navbar { position: sticky; top: 0; z-index: 50; height: var(--nav-h); background: var(--surface); border-bottom: 1px solid var(--border); }
+.nav-inner { display: flex; align-items: center; height: 100%; gap: 28px; }
+.nav-links { display: flex; align-items: center; gap: 4px; flex: 1; }
+.nav-link { position: relative; padding: 8px 12px; font-weight: 500; font-size: 0.93rem; color: var(--text-2); transition: color 0.15s; }
+.nav-link:hover { color: var(--text); }
+.nav-link.active { color: var(--text); }
+.nav-link.active::after { content: ''; position: absolute; left: 12px; right: 12px; bottom: -16px; height: 2px; background: var(--accent); }
+.nav-actions { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+.nav-auth { display: flex; gap: 8px; }
+.nav-auth-mobile, .nav-toggle { display: none; }
+.user-name { font-weight: 600; font-size: 0.88rem; }
+
+/* ---------- Footer ---------- */
+.footer { background: #15181e; color: #c4c8cf; padding: 56px 0 24px; }
+.footer .logo { color: #fff; }
+.footer-grid { display: grid; grid-template-columns: 1.6fr repeat(3, 1fr) 1.4fr; gap: 32px; }
+.footer-brand p { margin-top: 16px; font-size: 0.9rem; color: #94a3b8; max-width: 300px; }
+.footer h4 { color: #fff; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 14px; }
+.footer-grid a { display: flex; align-items: center; gap: 8px; color: #94a3b8; font-size: 0.9rem; padding: 4px 0; transition: color 0.2s; }
+.footer-grid a:hover { color: #fff; }
+.footer-bottom { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid #2a2f37; margin-top: 40px; padding-top: 20px; font-size: 0.82rem; color: #64748b; }
+.footer-bottom .muted { color: #7b818b; }
+.footer-bottom a { color: #a3a9b2; text-decoration: underline; }
+
+/* ---------- Car imagery ---------- */
+.car-photo { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center 60%; background: var(--surface-2); }
+
+/* ---------- Vehicle card ---------- */
+.vehicle-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 20px; }
+.vehicle-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; display: flex; flex-direction: column; transition: box-shadow 0.2s, border-color 0.2s; }
+.vehicle-card:hover { box-shadow: var(--shadow); border-color: var(--border-strong); }
+.vehicle-card.is-unavailable .vc-media img { filter: grayscale(0.8); opacity: 0.75; }
+.vc-status { position: absolute; left: 0; bottom: 0; padding: 4px 10px; background: rgba(21, 24, 30, 0.85); color: #fff; font-size: 0.75rem; font-weight: 600; }
+.vc-media { position: relative; overflow: hidden; }
+.fav-btn { position: absolute; top: 10px; right: 10px; width: 34px; height: 34px; border-radius: 50%; border: 0; display: grid; place-items: center; background: #fff; color: #3a404a; box-shadow: var(--shadow-sm); transition: color 0.15s; }
+.fav-btn:hover { color: #e11d48; }
+.fav-btn.active { color: #e11d48; }
+.fav-btn.active svg { fill: currentColor; }
+.vc-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.vc-meta { display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; font-weight: 600; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.04em; }
+.vc-rating { display: inline-flex; align-items: center; gap: 4px; color: var(--text); text-transform: none; letter-spacing: 0; }
+.vc-rating svg { color: #f5a400; fill: #f5a400; }
+.vc-title { margin: 0; font-size: 1.04rem; }
+.vc-sub { display: flex; align-items: center; gap: 5px; margin: 0; font-size: 0.83rem; color: var(--text-3); }
+.vc-title a:hover { color: var(--accent); }
+.vc-specs { list-style: none; padding: 0; margin: 2px 0 0; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 0.82rem; color: var(--text-2); }
+.vc-specs li { display: inline-flex; align-items: center; gap: 6px; }
+.vc-specs svg { color: var(--text-3); }
+.vc-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 12px; border-top: 1px solid var(--border); }
+.price { display: flex; align-items: baseline; gap: 4px; }
+.price strong { font-family: var(--font-display); font-size: 1.12rem; }
+.price span { color: var(--text-3); font-size: 0.82rem; }
+
+/* ---------- Rating ---------- */
+
+/* ---------- Skeleton ---------- */
+
+/* ---------- Empty state ---------- */
+.empty-state { text-align: center; padding: 56px 24px; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--surface); }
+.empty-state p { max-width: 420px; margin: 0 auto 18px; }
+
+/* ---------- Modal ---------- */
+
+/* ---------- Toasts ---------- */
+
+/* ---------- Tabs, segmented, switch ---------- */
+.switch { width: 44px; height: 24px; border-radius: 999px; border: 0; background: var(--border-strong); position: relative; transition: background-color 0.2s; padding: 0; }
+.switch span { position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: #fff; box-shadow: var(--shadow-sm); transition: transform 0.25s var(--ease); }
+.switch.on { background: var(--success); }
+.switch.on span { transform: translateX(20px); }
+
+/* ---------- Tables ---------- */
+.table-wrap { overflow-x: auto; margin: 0 -4px; }
+.table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+.table th { text-align: left; font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-3); padding: 10px 12px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+.table td { padding: 12px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+.table tbody tr { transition: background-color 0.15s; }
+.table tbody tr:hover { background: var(--surface-2); }
+.table tbody tr:last-child td { border-bottom: 0; }
+.row-actions { display: flex; gap: 6px; align-items: center; justify-content: flex-end; }
+
+/* ---------- Stats + charts ---------- */
+.stat-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 24px 0; }
+.stat-card { display: flex; gap: 14px; align-items: flex-start; padding: 18px; border-radius: var(--radius-lg); background: var(--surface); border: 1px solid var(--border); }
+.stat-card > div:last-child { display: flex; flex-direction: column; min-width: 0; }
+.stat-label { font-size: 0.8rem; color: var(--text-3); font-weight: 500; }
+.stat-value { font-family: var(--font-display); font-size: 1.5rem; line-height: 1.25; letter-spacing: -0.02em; }
+.stat-hint { font-size: 0.76rem; color: var(--text-3); }
+
+/* ---------- Stepper ---------- */
+
+/* ---------- Price summary ---------- */
+.price-summary { display: flex; flex-direction: column; gap: 8px; font-size: 0.88rem; }
+.ps-row { display: flex; justify-content: space-between; gap: 12px; color: var(--text-2); }
+.ps-row span:last-child { color: var(--text); font-weight: 500; white-space: nowrap; }
+.ps-total { display: flex; justify-content: space-between; align-items: baseline; padding-top: 12px; margin-top: 4px; border-top: 1px solid var(--border); font-weight: 600; }
+.ps-total strong { font-family: var(--font-display); font-size: 1.35rem; }
+
+/* ---------- Details list ---------- */
+.section-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+.section-row h2 { margin: 0; font-size: 1.2rem; }
+.price strong { white-space: nowrap; }
+.vc-foot .price { flex-direction: column; align-items: flex-start; gap: 0; line-height: 1.2; }
+.vc-foot .price span { font-size: 0.76rem; }
