@@ -34,7 +34,7 @@ function Footer() {
       </div>
 
       <div className="container footer-bottom">
-        <span>© 2026 DriveEase Ayma Rashid239</span>
+        <span>© 2026 DriveEase Ayma Rashid</span>
       
       </div>
     </footer>
