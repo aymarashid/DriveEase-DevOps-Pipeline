@@ -29,7 +29,7 @@ function Footer() {
           <h4>Contact</h4>
           <span>+92 42 111 22 333</span>
           <span>hello@driveease.demo</span>
-          <span>Main Boulevard, Gulberg , Lahore</span>
+          <span>Main Boulevard, GulbergIII , Lahore</span>
         </div>
       </div>
 
